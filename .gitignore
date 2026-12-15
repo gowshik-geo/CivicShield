@@ -1,0 +1,55 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# Node.js
+node_modules/
+dist/
+build/
+.vite/
+coverage/
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# GIS temporary files
+*.gpkg-wal
+*.gpkg-shm
+*.qgz~
+*.qgs~
+
+# Raw GIS datasets: do not upload original source files
+spatial_data/raw/**
+!spatial_data/raw/**/
+!spatial_data/raw/**/.gitkeep
+
+# Intermediate GIS datasets
+spatial_data/intermediate/**
+!spatial_data/intermediate/**/
+!spatial_data/intermediate/**/.gitkeep
+
+# Processed GIS datasets
+spatial_data/processed/**
+!spatial_data/processed/**/
+!spatial_data/processed/**/.gitkeep
+
+# GIS exports
+spatial_data/exports/**
+!spatial_data/exports/**/
+!spatial_data/exports/**/.gitkeep
